@@ -31,7 +31,7 @@ const SCREENS = {
     ],
   },
   homepage: {
-    src: "assets/homepage_updated.png",
+    src: "assets/home_updated.png",
     alt: "Camila Campa homepage",
     hotspots: [
       {
