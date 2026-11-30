@@ -31,7 +31,7 @@ const SCREENS = {
     ],
   },
   homepage: {
-    src: "assets/homepage.png",
+    src: "assets/homepage_updated.png",
     alt: "Camila Campa homepage",
     hotspots: [
       {
@@ -101,7 +101,7 @@ const SCREENS = {
         width: 30.2,
         height: 27.1,
         action: "popup",
-        src: "assets/popup_youtube.png",
+        src: "assets/popup_youtube_v2.png",
       },
       {
         label: "Twitch Channel",
@@ -110,7 +110,7 @@ const SCREENS = {
         width: 30.2,
         height: 27.1,
         action: "popup",
-        src: "assets/popup_twitch.png",
+        src: "assets/popup_twitch_v2.png",
       },
       {
         label: "Instagram",
@@ -119,7 +119,7 @@ const SCREENS = {
         width: 30.2,
         height: 27.1,
         action: "popup",
-        src: "assets/popup_instagram.png",
+        src: "assets/popup_instagram_v2.png",
       },
     ],
   },
