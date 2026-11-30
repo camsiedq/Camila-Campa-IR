@@ -111,6 +111,17 @@ body {
   display: none;
 }
 
+#popup-link {
+  left: 60.6%;
+  top: 70.9%;
+  width: 23.9%;
+  height: 4.4%;
+}
+
+#popup-link[hidden] {
+  display: none;
+}
+
 #popup-close {
   left: 82.4%;
   top: 9.7%;
@@ -192,4 +203,3 @@ body {
   padding: 6px 10px;
   cursor: pointer;
 }
-
