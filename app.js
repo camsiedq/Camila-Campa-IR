@@ -7,6 +7,7 @@ const hotspots = document.getElementById("hotspots");
 const popup = document.getElementById("popup");
 const popupShot = document.getElementById("popup-shot");
 const popupClose = document.getElementById("popup-close");
+const popupLink = document.getElementById("popup-link");
 const panel = document.getElementById("panel");
 const panelTitle = document.getElementById("panel-title");
 const panelBody = document.getElementById("panel-body");
@@ -102,6 +103,7 @@ const SCREENS = {
         height: 27.1,
         action: "popup",
         src: "assets/popup_youtube_v2.png",
+        link: "https://www.youtube.com/@7camilacampa7",
       },
       {
         label: "Twitch Channel",
@@ -111,6 +113,7 @@ const SCREENS = {
         height: 27.1,
         action: "popup",
         src: "assets/popup_twitch_v2.png",
+        link: "https://www.twitch.tv/7camilacampa7",
       },
       {
         label: "Instagram",
@@ -120,6 +123,7 @@ const SCREENS = {
         height: 27.1,
         action: "popup",
         src: "assets/popup_instagram_v2.png",
+        link: "https://www.instagram.com/7camilacampa7/",
       },
     ],
   },
@@ -272,7 +276,7 @@ function placeHotspots(spots) {
         return;
       }
       if (spot.action === "popup") {
-        openPopup(spot.src, spot.label);
+        openPopup(spot.src, spot.label, spot.link);
         return;
       }
       transitionTo(spot.to);
@@ -290,9 +294,16 @@ function closePopup() {
   popup.hidden = true;
   popupShot.removeAttribute("src");
   popupShot.alt = "";
+  popupLink.hidden = true;
+  popupLink.removeAttribute("href");
 }
 
-function openPopup(src, label) {
+function openPopup(src, label, link) {
+  popupLink.hidden = !link;
+  if (link) {
+    popupLink.href = link;
+    popupLink.setAttribute("aria-label", `Visit my ${label}`);
+  }
   popupShot.alt = label;
   popupShot.src = src;
   popup.hidden = false;
